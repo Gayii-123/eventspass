@@ -1,0 +1,77 @@
+<!--
+this project is a modern Event pass login page created using html and css.
+the page provide is divided into two sections:the left side contains the login form with username,password,and contact section,while the right side displays 
+a background image with promotional content -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Pass Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- LEFT SIDE -->
+    <div class="left">
+
+        <div class="logo">
+            <span class="icon">P</span>
+            <h1>EVENTSPASS</h1>
+        </div>
+
+        <h2>Log in</h2>
+
+        <!-- LOGIN FORM -->
+        <form id="loginForm">
+
+            <label>Username</label>
+            <input type="text" id="username" placeholder="Enter username">
+
+            <label>Password</label>
+            <input type="password" id="password" placeholder="Enter password">
+
+            <div class="remember">
+                <input type="checkbox">
+                <span>Remember me</span>
+            </div>
+
+            <button type="submit">Login</button>
+
+            <!-- ERROR MESSAGE -->
+            <p id="errorMsg" style="color:red; margin-top:10px;"></p>
+
+        </form>
+
+        <div class="contact-box">
+            <p>Don't have an EventsPass account?</p>
+            <button>Contact us</button>
+        </div>
+
+    </div>
+
+    <!-- RIGHT SIDE -->
+    <div class="right">
+
+        <div class="overlay">
+            <h1>
+                Discover how EventsPass quickly launches ticketing
+                and registration for event organizers worldwide.
+            </h1>
+
+            <button>Learn more</button>
+        </div>
+
+    </div>
+
+</div>
+
+<!-- LINK EXTERNAL JS FILE -->
+<script src="loginscript.js"></script>
+
+</body>
+</html>
